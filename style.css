@@ -1,0 +1,67 @@
+body{
+    font-family: "Acme", sans-serif;
+    text-align: center;
+    margin:20px;
+    background:linear-gradient(rgb(51, 183, 51),rgb(64, 64, 212),rgb(199, 199, 236));
+}
+#main{
+    border:5px solid pink;
+    margin-top:5px;
+    width: 200px;
+    border-radius: 50%;
+}
+.heading{
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+}
+
+#age{
+    margin-bottom:0px;
+    background-color: rgb(252, 88, 88);
+    padding: 5px 10px;
+    border-radius: 10%;
+}
+#date{
+    margin-top: 10px;
+    background-color: rgb(252, 88, 88);
+    padding: 5px 10px;
+    border-radius: 10%; 
+}
+#gift-title{
+    margin-top:50px;
+    margin-bottom: 0px;
+}
+#gift-hint{
+    margin-top: 2px;
+    
+}
+.gift-img{
+    background-image: url("images/gift-cover.jpg");
+    background-size:cover;
+    width:400px;
+    height:400px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    border: 6px solid white;
+    border-radius: 20px;
+}
+#gift-img-celebrate:hover{
+    background-image: url("images/happy.gif");
+}
+#gift-img-genius:hover{
+    background-image: url("images/genius.gif");
+}
+
+#gift-img-badass:hover{
+    background-image: url("images/badass.gif");
+
+}
+#gift-img-cheers{
+    height:300px
+}
+#gift-img-cheers:hover{
+    background-image: url("images/cheers.gif");
+
+}
